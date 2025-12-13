@@ -23,10 +23,19 @@ class loginpage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(left: 200,right: 40,bottom: 20),
+                  child: Text("LOGIN",style: TextStyle(fontSize: 24,fontWeight: FontWeight.bold),),
+                ),
+              ],
+            ),
             Padding(
               padding: const EdgeInsets.only(left: 70, right: 70),
               child: TextFormField(
                 decoration: InputDecoration(
+                  prefixIcon: Icon(Icons.person),
                   label: Text('username(email)'),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(15),
@@ -38,6 +47,7 @@ class loginpage extends StatelessWidget {
               padding: const EdgeInsets.only(left: 70, right: 70, top: 30),
               child: TextFormField(
                 decoration: InputDecoration(
+                  prefixIcon: Icon(Icons.lock),
                   label: Text("password"),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(15),
@@ -69,10 +79,11 @@ class loginpage extends StatelessWidget {
             
             }, child: Text("register",style: TextStyle(color: Colors.blueAccent,fontWeight: FontWeight.bold),))
               ],
-            ),
+            ),TextButton(onPressed: (){}, child: Text("forgot password",style: TextStyle(color: Colors.blue, fontWeight: FontWeight.bold),))
           ],
         ),
       ),
+    
     );
   }
 }

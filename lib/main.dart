@@ -1,6 +1,11 @@
-import 'package:evidenceprotection/chanagepassword.dart';
+
+import 'package:evidenceprotection/changepassword.dart';
+import 'package:evidenceprotection/editprofile.dart';
+import 'package:evidenceprotection/forgotpassword.dart';
 import 'package:evidenceprotection/login.dart';
+import 'package:evidenceprotection/previewpage.dart';
 import 'package:evidenceprotection/registerpage.dart';
+import 'package:evidenceprotection/viewprofile.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -15,6 +20,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
         // This is the theme of your application.
         //
@@ -33,7 +39,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Registerpage(),
+      home:Viewprofile (),
       
     );
   }

@@ -68,7 +68,7 @@ class _RegisterpageState extends State<Registerpage> {
             border: OutlineInputBorder(borderRadius:BorderRadius.circular(15), )),),
              TextFormField(decoration: InputDecoration(label: Text("password"),
             border: OutlineInputBorder(borderRadius:BorderRadius.circular(15), )),),
-          ElevatedButton(onPressed: (){}, child: Text("submit"),style: ElevatedButton.styleFrom(backgroundColor: Colors.blueAccent),),
+          ElevatedButton(onPressed: (){}, child: Text("submit",style: TextStyle(color: Colors.black),),style: ElevatedButton.styleFrom(backgroundColor: Colors.blueAccent),),
           
           ],
               ),
